@@ -7,6 +7,9 @@ images:
 - name: nginx
   newName: ghcr.io/thinking-always/frontend
   newTag: 01e6c91fc29f8f10a882dec4c0632112f3b158c0
+- name: notification
+  newName: ghcr.io/thinking-always/notification
+  newTag: 691aebdf8f6d26c888e579bbceba4b7c86875782
 - name: order
   newName: ghcr.io/thinking-always/order
   newTag: 32d222df0c7a3e7c4f2b3514f6766dce37564080
