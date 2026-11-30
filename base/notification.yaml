@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: notification
+  labels: {app: notification, version: v1}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: notification, version: v1}
+  template:
+    metadata:
+      labels: {app: notification, version: v1}
+    spec:
+      containers:
+        - name: notification
+          image: notification
+          ports:
+            - containerPort: 8080
+          env:
+            - name: FAIL_RATE
+              value: "0"
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: notification
+  labels: {app: notification}
+spec:
+  selector: {app: notification}
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080

@@ -7,3 +7,4 @@ resources:
   - order.yaml
   - gateway.yaml
   - destinationrule.yaml
+  - notification.yaml

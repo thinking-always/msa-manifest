@@ -21,6 +21,8 @@ spec:
               value: "http://product"
             - name: PAYMENT_URL
               value: "http://payment"
+            - name: NOTIFICATION_URL
+              value: "http://notification"
           readinessProbe:
             httpGet:
               path: /healthz
