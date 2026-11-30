@@ -6,7 +6,7 @@ resources:
 images:
 - name: nginx
   newName: ghcr.io/thinking-always/frontend
-  newTag: 4aedc183dc432784197c0edaad514480819070c3
+  newTag: 01e6c91fc29f8f10a882dec4c0632112f3b158c0
 - name: order
   newName: ghcr.io/thinking-always/order
   newTag: 6fffcc03d7893252c3d36a5330af117697f86dbd
