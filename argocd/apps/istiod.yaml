@@ -8,11 +8,14 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://istio-release.storage.googleapis.com/charts
+    repoURL: https://blob.istio.io/istio-release/charts
     chart: istiod
     targetRevision: 1.30.8
     helm:
       releaseName: istiod
+      valuesObject:
+        global:  
+          hub: docker.io/istio
   destination:
     server: https://kubernetes.default.svc
     namespace: istio-system
