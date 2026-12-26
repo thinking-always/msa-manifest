@@ -3,6 +3,7 @@ kind: Kustomization
 resources:
   - frontend.yaml
   - product.yaml
+  - product-v2.yaml
   - payment.yaml
   - order.yaml
   - gateway.yaml
