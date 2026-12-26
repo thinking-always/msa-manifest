@@ -32,6 +32,13 @@ spec:
             subset: v1
             port:
               number: 80
+          weight: 90
+        - destination:
+            host: product
+            subset: v2
+            port:
+              number: 80
+          weight: 10
     - match:
         - uri:
             prefix: /api/orders
