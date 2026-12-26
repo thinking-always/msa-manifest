@@ -52,3 +52,22 @@ spec:
             host: frontend
             port:
               number: 80
+---
+#카나리 배포 내부 규칙
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: product-canary
+spec:
+  hosts:
+    - product
+  http:
+    - route:
+        - destination:
+            host: product
+            subset: v1
+          weight: 90
+        - destination:
+            host: product
+            subset: v2
+          weight: 10
