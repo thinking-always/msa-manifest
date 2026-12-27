@@ -18,7 +18,7 @@ images:
   newTag: d193b39007b2a21c7675c3b57c0058d91f9023ba
 - name: product
   newName: ghcr.io/thinking-always/product
-  newTag: 7826f59a073c2b373fd4838f819237bcf37bc8e4
+  newTag: 2b4b028060123749e2412200eb9ac20dbf5319d7
 replicas:
 - count: 1
   name: frontend
