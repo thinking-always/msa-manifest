@@ -8,7 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: <https://traefik.github.io/charts>
+    repoURL: https://traefik.github.io/charts
     chart: traefik
     targetRevision: CHANGE_ME
     helm:
@@ -27,7 +27,7 @@ spec:
             ingressEndpoint:
               ip: 127.0.0.1
   destination:
-    server: <https://kubernetes.default.svc>
+    server: https://kubernetes.default.svc
     namespace: traefik
   syncPolicy:
     automated:
